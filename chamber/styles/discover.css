@@ -1,0 +1,175 @@
+.discover-main {
+    max-width: 1200px;
+}
+
+.discover-intro {
+    margin-bottom: 2rem;
+}
+
+.discover-intro h1 {
+    color: var(--primary-color);
+    font-size: clamp(2rem, 5vw, 3rem);
+    margin: 0 0 0.75rem;
+}
+
+.discover-intro > p {
+    max-width: 70ch;
+    line-height: 1.6;
+}
+
+.area-snapshot {
+    background: white;
+    border-left: 5px solid var(--accent1-color);
+    margin-top: 1.5rem;
+    padding: 1rem 1.25rem;
+}
+
+.area-snapshot h2,
+.places-section > h2 {
+    color: var(--primary-color);
+}
+
+.area-snapshot p {
+    margin: 0.5rem 0;
+}
+
+.visit-message {
+    border-top: 1px solid #dbe3e8;
+    color: var(--secondary-color);
+    font-weight: 700;
+    margin-top: 1rem !important;
+    padding-top: 0.75rem;
+}
+
+.places-section > h2 {
+    margin-bottom: 1rem;
+}
+
+.places-grid {
+    display: grid;
+    gap: 1rem;
+    grid-template-areas:
+        "table-mountain"
+        "va-waterfront"
+        "kirstenbosch"
+        "robben-island"
+        "bo-kaap"
+        "cape-point"
+        "companys-garden"
+        "two-oceans";
+    grid-auto-rows: minmax(0, auto);
+}
+
+.place-card {
+    background: white;
+    border-radius: 0.5rem;
+    box-shadow: 0 3px 12px rgba(12, 45, 94, 0.12);
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    overflow: hidden;
+    padding: 1rem;
+}
+
+.place-card h2 {
+    color: var(--primary-color);
+    margin: 0 0 0.75rem;
+}
+
+.place-card figure {
+    margin: 0 0 0.75rem;
+}
+
+.place-card img {
+    aspect-ratio: 3 / 2;
+    border-radius: 0.25rem;
+    display: block;
+    height: auto;
+    object-fit: cover;
+    width: 100%;
+}
+
+.place-card address {
+    font-style: normal;
+    font-weight: 600;
+    line-height: 1.4;
+}
+
+.place-card p {
+    line-height: 1.5;
+}
+
+.place-card button {
+    align-self: flex-start;
+    background: var(--primary-color);
+    border: 0;
+    border-radius: 0.25rem;
+    color: white;
+    cursor: pointer;
+    font: inherit;
+    font-weight: 700;
+    margin-top: auto;
+    padding: 0.65rem 1rem;
+}
+
+.place-card button:hover,
+.place-card button:focus-visible {
+    background: var(--secondary-color);
+}
+
+.place-1 { grid-area: table-mountain; }
+.place-2 { grid-area: va-waterfront; }
+.place-3 { grid-area: kirstenbosch; }
+.place-4 { grid-area: robben-island; }
+.place-5 { grid-area: bo-kaap; }
+.place-6 { grid-area: cape-point; }
+.place-7 { grid-area: companys-garden; }
+.place-8 { grid-area: two-oceans; }
+
+@media (min-width: 641px) {
+    .places-grid {
+        gap: 1.25rem;
+        grid-template-areas:
+            "table-mountain table-mountain va-waterfront"
+            "table-mountain table-mountain bo-kaap"
+            "kirstenbosch robben-island bo-kaap"
+            "cape-point robben-island two-oceans"
+            "companys-garden companys-garden two-oceans";
+    }
+
+    .place-card {
+        padding: 1.25rem;
+    }
+
+    .place-card img {
+        transition: filter 180ms ease, transform 180ms ease;
+    }
+
+    .place-card figure {
+        overflow: hidden;
+    }
+
+    .place-card:hover img {
+        filter: saturate(1.2) contrast(1.05);
+        transform: scale(1.04);
+    }
+}
+
+@media (min-width: 1025px) {
+    .places-grid {
+        gap: 1.5rem;
+        grid-template-areas:
+            "table-mountain table-mountain va-waterfront va-waterfront"
+            "table-mountain table-mountain bo-kaap kirstenbosch"
+            "robben-island robben-island bo-kaap kirstenbosch"
+            "cape-point cape-point companys-garden companys-garden"
+            "cape-point cape-point companys-garden companys-garden"
+            "two-oceans two-oceans two-oceans two-oceans";
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .place-card img {
+        transition: none;
+    }
+}

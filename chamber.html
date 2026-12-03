@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en-US">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>Cape Town Chamber of Commerce - Directory</title>
+    <meta name="description" content="Explore and connect with premier local businesses in the Mother City. The official Cape Town Chamber Member Directory.">
+    <meta name="author" content="Kekeletso Nhlapo">
+
+    <link rel="icon" href="images/favicon.icon" type="image/x-icon">
+
+    <meta property="og:title" content="Cape Town Chamber - Business Directory">
+    <meta property="og:description" content="Supporting business growth across the Western Cape. Toggle through our list of local enterprises.">
+    <meta property="og:image" content="https://keke003.github.io/wdd231/chamber/images/memberships-cape-chamber.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="1200">
+    <meta property="og:url" content="https://keke003.github.io/wdd231/chamber/directory.html">
+    <meta property="og:type" content="website">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Xanh+Mono:ital@0;1&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/normalize.css">
+    <link rel="stylesheet" href="styles/small.css">
+ 
+    <script src="scripts/directory.js" defer></script>
+</head>
+<body> 
+    
+    <header>
+        <div class="logo-area">
+            <img src="images/chamber.png" alt="Cape Town Chamber Logo" width="80" height="80">
+            <div>
+                <p class="logo-name">Cape Town</p>
+                <p>CHAMBER OF COMMERCE</p>
+            </div>
+        </div>
+        <button id="menu-toggle" type="button" aria-label="Toggle Navigation Menu" aria-controls="primary-nav" aria-expanded="false">&#9776;</button>
+        <nav id="primary-nav">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="chamber/index.html" class="active" aria-current="page">Directory</a></li>
+                <li><a href="#join">Join</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="directory-controls">
+            <h1>Cape Town Chamber of Commerce - Directory</h1>
+            <div class="toggle-buttons">
+                <button id="grid-btn" class="active" aria-label="Grid View">Grid View ⏹️</button>
+                <button id="list-btn" aria-label="List View">List View</button>
+            </div>
+        </div>
+
+        <section class="weather" aria-labelledby="weather-heading">
+            <h2 id="weather-heading">Cape Town Weather</h2>
+            <div id="current-weather">Loading current weather...</div>
+            <div id="weather-forecast">Loading forecast...</div>
+        </section>
+
+        <section class="spotlights" aria-labelledby="spotlights-heading">
+            <h2 id="spotlights-heading">Member Spotlights</h2>
+            <div id="spotlight-container"></div>
+        </section>
+
+        <article id="directory-container" class="grid-view"></article>
+    </main>
+
+    <footer>
+        <div class="footer-contact">
+            <p><strong>Cape Town Chamber of Commerce</strong></p>
+            <p>100 Chamber Plaza, City Center</p>
+            <p>info@chamber.org | (+27)010 0000</p>
+        </div>
+        <div class="footer-dev">
+            <p>&copy; <span id="current-year"></span> | Kekeletso Nhlapo | WDD231</p>
+            <p>Last Modification: <span id="lastModified"></span></p>
+        </div>
+    </footer>
+
+</body>
+</html>
+
+      
